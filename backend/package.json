@@ -1,0 +1,23 @@
+{
+  "name": "tremor-monitor-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js backend for real-time tremor frequency monitoring over Arduino USB serial.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "list-ports": "node scripts/list-serial-ports.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "@serialport/parser-readline": "^13.0.0",
+    "ws": "^8.18.3",
+    "serialport": "^13.0.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
