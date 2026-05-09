@@ -8,6 +8,8 @@ const log = createLogger("serial");
 export function createSerialIngestService({ path, baudRate, onSample, onStatus }) {
   let port = null;
   let parser = null;
+  let lineCount = 0;
+  let lastLineAtMs = null;
 
   function start() {
     if (!path) {
@@ -23,6 +25,8 @@ export function createSerialIngestService({ path, baudRate, onSample, onStatus }
         return;
       }
       log.info("serial port opened", { path, baudRate });
+      lineCount = 0;
+      lastLineAtMs = null;
       onStatus?.({ serialConnected: true, ingestMode: "serial", path, baudRate });
     });
 
@@ -41,6 +45,14 @@ export function createSerialIngestService({ path, baudRate, onSample, onStatus }
     parser.on("data", (line) => {
       const trimmed = String(line).trim();
       if (!trimmed) return;
+
+      lineCount += 1;
+      lastLineAtMs = Date.now();
+      if (lineCount === 1) {
+        log.info("first serial line received", { preview: trimmed.slice(0, 120) });
+      } else if (lineCount % 200 === 0) {
+        log.info("serial ingest heartbeat", { lines: lineCount, lastLineAtMs });
+      }
 
       let obj;
       try {

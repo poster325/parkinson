@@ -32,6 +32,33 @@ export function createExpressApp({ getStatus, getConfig, staticDir }) {
     }
   }
 
+  // If the frontend hasn't been built yet, make `/` helpful (instead of "Cannot GET /").
+  app.get("/", (_req, res) => {
+    res
+      .status(200)
+      .type("text/plain")
+      .send(
+        [
+          "Backend is running.",
+          "",
+          "To view the dashboard during development, start the frontend:",
+          "  cd frontend",
+          "  npm run dev",
+          "and open: http://localhost:5173/",
+          "",
+          "To serve the built frontend from the backend (mobile/real website):",
+          "  cd frontend",
+          "  npm run build",
+          "then open: http://localhost:3001/",
+          "",
+          "Useful endpoints:",
+          "  GET /health",
+          "  GET /status",
+          "  GET /config"
+        ].join("\n")
+      );
+  });
+
   return app;
 }
 

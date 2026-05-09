@@ -5,9 +5,20 @@ export function useWebSocket() {
   const url = useMemo(() => {
     const envUrl = import.meta.env.VITE_WS_URL;
     if (envUrl) return envUrl;
+
+    const proto = window.location.protocol === "https:" ? "wss:" : "ws:";
+
+    // During local development we run:
+    // - frontend on Vite dev server (http://localhost:5173)
+    // - backend + WebSocket on http://localhost:3001
+    // In that case we need to point the WS client explicitly at the backend.
+    if (import.meta.env.DEV) {
+      const host = window.location.hostname || "localhost";
+      return `${proto}//${host}:3001`;
+    }
+
     // Default to same host as the website (works on mobile when served by backend).
     // If you open http://<PC-IP>:3001 on your phone, this becomes ws://<PC-IP>:3001
-    const proto = window.location.protocol === "https:" ? "wss:" : "ws:";
     return `${proto}//${window.location.host}`;
   }, []);
 
