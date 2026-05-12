@@ -27,6 +27,7 @@ function stringFromEnv(name, fallback) {
 export function loadConfig() {
   const httpPort = numberFromEnv("HTTP_PORT", 3001);
   const httpHost = stringFromEnv("HTTP_HOST", "localhost");
+  const serveFrontend = booleanFromEnv("SERVE_FRONTEND", false);
 
   const serialMode = stringFromEnv("SERIAL_MODE", "serial"); // serial|sim
   const serialPortPath = stringFromEnv("SERIAL_PORT", "");
@@ -44,6 +45,8 @@ export function loadConfig() {
 
   const useGyroMagnitude = booleanFromEnv("USE_GYRO_MAGNITUDE", false);
   const enableBandpass = booleanFromEnv("ENABLE_BANDPASS", false);
+  const backupEnabled = booleanFromEnv("BACKUP_ENABLED", true);
+  const backupDir = stringFromEnv("BACKUP_DIR", "data");
 
   if (!["serial", "sim"].includes(serialMode)) {
     throw new Error('SERIAL_MODE must be one of "serial", "sim"');
@@ -77,6 +80,7 @@ export function loadConfig() {
   return {
     httpPort,
     httpHost,
+    serveFrontend,
     serial: {
       mode: serialMode,
       path: serialPortPath,
@@ -94,6 +98,10 @@ export function loadConfig() {
     },
     ws: {
       sampleBroadcastHz: wsSampleBroadcastHz
+    },
+    backup: {
+      enabled: backupEnabled,
+      dir: backupDir
     },
     sim
   };

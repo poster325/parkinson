@@ -28,6 +28,12 @@ export class RollingBuffer {
     }
   }
 
+  clear() {
+    this._arr = new Array(this._cap);
+    this._start = 0;
+    this._size = 0;
+  }
+
   latest(n) {
     const take = Math.min(Math.max(0, n), this._size);
     const out = new Array(take);

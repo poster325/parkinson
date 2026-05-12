@@ -22,6 +22,18 @@ static const int JSON_DECIMALS = 3;
 
 Adafruit_MPU6050 mpu;
 static unsigned long nextSampleUs = 0;
+static int zeroReadStreak = 0;
+
+static bool beginAndConfigureMpu() {
+  if (!mpu.begin()) return false;
+
+  // Reasonable defaults; can tweak later.
+  mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
+  mpu.setGyroRange(MPU6050_RANGE_500_DEG);
+  mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
+  zeroReadStreak = 0;
+  return true;
+}
 
 static void writeJsonSampleLine(
   unsigned long timestampMs,
@@ -59,14 +71,9 @@ void setup() {
   Wire.begin();
   Wire.setClock(400000); // 400kHz
 
-  if (!mpu.begin()) {
+  if (!beginAndConfigureMpu()) {
     while (true) delay(1000);
   }
-
-  // Reasonable defaults; can tweak later.
-  mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
-  mpu.setGyroRange(MPU6050_RANGE_500_DEG);
-  mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
 
   nextSampleUs = micros() + SAMPLE_PERIOD_US;
 }
@@ -92,6 +99,16 @@ void loop() {
   const float ay = accel.acceleration.y;
   const float az = accel.acceleration.z;
 
+  if (ax == 0.0f && ay == 0.0f && az == 0.0f && gxDeg == 0.0f && gyDeg == 0.0f && gzDeg == 0.0f) {
+    zeroReadStreak += 1;
+    if (zeroReadStreak >= 10) {
+      beginAndConfigureMpu();
+      nextSampleUs = micros() + SAMPLE_PERIOD_US;
+    }
+  } else {
+    zeroReadStreak = 0;
+  }
+
   writeJsonSampleLine(tMs, ax, ay, az, gxDeg, gyDeg, gzDeg);
 
   // Catch-up protection if USB/loop stalls: avoid bursts.
@@ -100,4 +117,3 @@ void loop() {
     nextSampleUs = afterUs + SAMPLE_PERIOD_US;
   }
 }
-

@@ -11,7 +11,7 @@ export default function RawDataTable({ sample }) {
 
   return (
     <div className="card">
-      <div className="card-title">Latest sample</div>
+      <div className="card-title">최신 샘플 (Latest sample)</div>
       <table className="table">
         <tbody>
           {rows.map(([k, v]) => (
@@ -22,7 +22,7 @@ export default function RawDataTable({ sample }) {
           ))}
         </tbody>
       </table>
-      <div className="hint">Source: newline-delimited JSON over USB serial</div>
+      <div className="hint">출처 (Source): USB 시리얼의 줄 단위 JSON (newline-delimited JSON over USB serial)</div>
     </div>
   );
 }

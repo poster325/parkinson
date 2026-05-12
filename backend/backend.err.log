@@ -1,0 +1,3 @@
+{"t":"2026-05-09T08:28:30.649Z","level":"warn","scope":"serial","msg":"serial port closed"}
+{"t":"2026-05-09T08:28:32.662Z","level":"error","scope":"serial","msg":"failed to open serial port","path":"COM5","error":"Opening COM5: File not found"}
+{"t":"2026-05-09T08:28:34.677Z","level":"error","scope":"serial","msg":"failed to open serial port","path":"COM5","error":"Opening COM5: File not found"}

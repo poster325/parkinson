@@ -1,0 +1,407 @@
+
+> tremor-monitor-backend@0.1.0 dev
+> node --watch src/index.js
+
+{"t":"2026-05-09T07:37:59.870Z","level":"info","scope":"main","msg":"server listening","httpHost":"localhost","httpPort":3001,"ws":"same-port"}
+{"t":"2026-05-09T07:37:59.886Z","level":"info","scope":"serial","msg":"serial port opened","path":"COM5","baudRate":115200}
+{"t":"2026-05-09T07:37:59.887Z","level":"info","scope":"serial","msg":"first serial line received","preview":"\"\":0.000}"}
+{"t":"2026-05-09T07:37:59.889Z","level":"info","scope":"backup","msg":"sample backup enabled","filePath":"C:\\Users\\user\\Desktop\\parkinson - main\\backend\\data\\samples-2026-05-09.jsonl"}
+{"t":"2026-05-09T07:38:01.809Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:38:06.325Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":200,"lastLineAtMs":1778312286325}
+{"t":"2026-05-09T07:38:10.323Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":400,"lastLineAtMs":1778312290323}
+{"t":"2026-05-09T07:38:14.321Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":600,"lastLineAtMs":1778312294321}
+{"t":"2026-05-09T07:38:18.319Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":800,"lastLineAtMs":1778312298319}
+{"t":"2026-05-09T07:38:22.317Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1000,"lastLineAtMs":1778312302317}
+{"t":"2026-05-09T07:38:22.784Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:38:22.938Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:38:22.949Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:38:22.953Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:38:26.315Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1200,"lastLineAtMs":1778312306315}
+{"t":"2026-05-09T07:38:30.310Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1400,"lastLineAtMs":1778312310310}
+{"t":"2026-05-09T07:38:34.307Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1600,"lastLineAtMs":1778312314307}
+{"t":"2026-05-09T07:38:38.305Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1800,"lastLineAtMs":1778312318305}
+{"t":"2026-05-09T07:38:42.303Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2000,"lastLineAtMs":1778312322303}
+{"t":"2026-05-09T07:38:46.301Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2200,"lastLineAtMs":1778312326301}
+{"t":"2026-05-09T07:38:50.299Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2400,"lastLineAtMs":1778312330299}
+{"t":"2026-05-09T07:38:54.297Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2600,"lastLineAtMs":1778312334297}
+{"t":"2026-05-09T07:38:58.295Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2800,"lastLineAtMs":1778312338295}
+{"t":"2026-05-09T07:39:02.291Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3000,"lastLineAtMs":1778312342291}
+{"t":"2026-05-09T07:39:06.289Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3200,"lastLineAtMs":1778312346289}
+{"t":"2026-05-09T07:39:10.286Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3400,"lastLineAtMs":1778312350286}
+{"t":"2026-05-09T07:39:14.287Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3600,"lastLineAtMs":1778312354287}
+{"t":"2026-05-09T07:39:18.282Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3800,"lastLineAtMs":1778312358282}
+{"t":"2026-05-09T07:39:22.280Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4000,"lastLineAtMs":1778312362280}
+{"t":"2026-05-09T07:39:26.278Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4200,"lastLineAtMs":1778312366278}
+{"t":"2026-05-09T07:39:30.276Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4400,"lastLineAtMs":1778312370276}
+{"t":"2026-05-09T07:39:34.274Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4600,"lastLineAtMs":1778312374274}
+{"t":"2026-05-09T07:39:38.272Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4800,"lastLineAtMs":1778312378272}
+{"t":"2026-05-09T07:39:42.270Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5000,"lastLineAtMs":1778312382270}
+{"t":"2026-05-09T07:39:46.268Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5200,"lastLineAtMs":1778312386268}
+Restarting 'src/index.js'
+{"t":"2026-05-09T07:39:49.922Z","level":"info","scope":"main","msg":"server listening","httpHost":"localhost","httpPort":3001,"ws":"same-port"}
+{"t":"2026-05-09T07:39:49.937Z","level":"info","scope":"serial","msg":"serial port opened","path":"COM5","baudRate":115200}
+{"t":"2026-05-09T07:39:49.938Z","level":"info","scope":"serial","msg":"first serial line received","preview":"\"0.000,\"ay\":0.000,\"az\":0.000,\"gx\":0.000,\"gy\":0.000,\"gz\":0.000}"}
+{"t":"2026-05-09T07:39:50.016Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:39:52.560Z","level":"info","scope":"backup","msg":"sample backup enabled","filePath":"C:\\Users\\user\\Desktop\\parkinson - main\\backend\\data\\samples-2026-05-09.jsonl"}
+{"t":"2026-05-09T07:39:56.476Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":200,"lastLineAtMs":1778312396476}
+{"t":"2026-05-09T07:40:00.474Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":400,"lastLineAtMs":1778312400474}
+{"t":"2026-05-09T07:40:04.472Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":600,"lastLineAtMs":1778312404472}
+{"t":"2026-05-09T07:40:08.470Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":800,"lastLineAtMs":1778312408470}
+{"t":"2026-05-09T07:40:12.464Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1000,"lastLineAtMs":1778312412464}
+{"t":"2026-05-09T07:40:16.462Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1200,"lastLineAtMs":1778312416462}
+{"t":"2026-05-09T07:40:20.460Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1400,"lastLineAtMs":1778312420460}
+{"t":"2026-05-09T07:40:24.458Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1600,"lastLineAtMs":1778312424458}
+{"t":"2026-05-09T07:40:28.455Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1800,"lastLineAtMs":1778312428455}
+{"t":"2026-05-09T07:40:32.453Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2000,"lastLineAtMs":1778312432453}
+{"t":"2026-05-09T07:40:36.454Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2200,"lastLineAtMs":1778312436454}
+{"t":"2026-05-09T07:40:40.450Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2400,"lastLineAtMs":1778312440450}
+{"t":"2026-05-09T07:40:43.438Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:40:43.546Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:40:43.561Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:40:43.599Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:40:44.447Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2600,"lastLineAtMs":1778312444447}
+{"t":"2026-05-09T07:40:48.445Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2800,"lastLineAtMs":1778312448445}
+{"t":"2026-05-09T07:40:52.444Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3000,"lastLineAtMs":1778312452444}
+{"t":"2026-05-09T07:40:53.667Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:40:53.757Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:40:53.767Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:40:53.771Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:40:56.442Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3200,"lastLineAtMs":1778312456442}
+{"t":"2026-05-09T07:41:00.436Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3400,"lastLineAtMs":1778312460436}
+{"t":"2026-05-09T07:41:04.545Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3600,"lastLineAtMs":1778312464545}
+{"t":"2026-05-09T07:41:08.543Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3800,"lastLineAtMs":1778312468543}
+{"t":"2026-05-09T07:41:13.045Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4000,"lastLineAtMs":1778312473045}
+{"t":"2026-05-09T07:41:17.043Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4200,"lastLineAtMs":1778312477043}
+{"t":"2026-05-09T07:41:21.040Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4400,"lastLineAtMs":1778312481040}
+{"t":"2026-05-09T07:41:25.038Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4600,"lastLineAtMs":1778312485038}
+{"t":"2026-05-09T07:41:29.036Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4800,"lastLineAtMs":1778312489036}
+{"t":"2026-05-09T07:41:33.034Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5000,"lastLineAtMs":1778312493034}
+{"t":"2026-05-09T07:41:37.962Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5200,"lastLineAtMs":1778312497962}
+{"t":"2026-05-09T07:41:41.960Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5400,"lastLineAtMs":1778312501960}
+{"t":"2026-05-09T07:41:45.957Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5600,"lastLineAtMs":1778312505957}
+{"t":"2026-05-09T07:41:49.953Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5800,"lastLineAtMs":1778312509953}
+{"t":"2026-05-09T07:41:53.951Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6000,"lastLineAtMs":1778312513951}
+{"t":"2026-05-09T07:41:57.949Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6200,"lastLineAtMs":1778312517949}
+{"t":"2026-05-09T07:42:01.947Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6400,"lastLineAtMs":1778312521947}
+{"t":"2026-05-09T07:42:05.958Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6600,"lastLineAtMs":1778312525958}
+{"t":"2026-05-09T07:42:09.943Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6800,"lastLineAtMs":1778312529943}
+{"t":"2026-05-09T07:42:13.941Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7000,"lastLineAtMs":1778312533940}
+{"t":"2026-05-09T07:42:17.940Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7200,"lastLineAtMs":1778312537940}
+{"t":"2026-05-09T07:42:21.936Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7400,"lastLineAtMs":1778312541936}
+{"t":"2026-05-09T07:42:25.955Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7600,"lastLineAtMs":1778312545955}
+{"t":"2026-05-09T07:42:29.932Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7800,"lastLineAtMs":1778312549932}
+{"t":"2026-05-09T07:42:33.926Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8000,"lastLineAtMs":1778312553926}
+{"t":"2026-05-09T07:42:37.924Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8200,"lastLineAtMs":1778312557924}
+{"t":"2026-05-09T07:42:41.922Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8400,"lastLineAtMs":1778312561922}
+{"t":"2026-05-09T07:42:45.920Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8600,"lastLineAtMs":1778312565920}
+{"t":"2026-05-09T07:42:49.918Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8800,"lastLineAtMs":1778312569918}
+{"t":"2026-05-09T07:42:53.913Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9000,"lastLineAtMs":1778312573913}
+{"t":"2026-05-09T07:42:57.911Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9200,"lastLineAtMs":1778312577911}
+{"t":"2026-05-09T07:43:01.909Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9400,"lastLineAtMs":1778312581909}
+{"t":"2026-05-09T07:43:05.907Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9600,"lastLineAtMs":1778312585907}
+{"t":"2026-05-09T07:43:09.905Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9800,"lastLineAtMs":1778312589905}
+{"t":"2026-05-09T07:43:13.899Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10000,"lastLineAtMs":1778312593899}
+{"t":"2026-05-09T07:43:17.897Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10200,"lastLineAtMs":1778312597897}
+{"t":"2026-05-09T07:43:21.895Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10400,"lastLineAtMs":1778312601895}
+{"t":"2026-05-09T07:43:25.892Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10600,"lastLineAtMs":1778312605892}
+{"t":"2026-05-09T07:43:29.890Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10800,"lastLineAtMs":1778312609890}
+{"t":"2026-05-09T07:43:33.888Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11000,"lastLineAtMs":1778312613888}
+{"t":"2026-05-09T07:43:37.886Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11200,"lastLineAtMs":1778312617886}
+{"t":"2026-05-09T07:43:41.884Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11400,"lastLineAtMs":1778312621884}
+{"t":"2026-05-09T07:43:45.882Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11600,"lastLineAtMs":1778312625882}
+{"t":"2026-05-09T07:43:49.880Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11800,"lastLineAtMs":1778312629880}
+{"t":"2026-05-09T07:43:53.870Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12000,"lastLineAtMs":1778312633870}
+{"t":"2026-05-09T07:43:57.868Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12200,"lastLineAtMs":1778312637868}
+{"t":"2026-05-09T07:44:01.866Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12400,"lastLineAtMs":1778312641866}
+{"t":"2026-05-09T07:44:05.864Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12600,"lastLineAtMs":1778312645864}
+{"t":"2026-05-09T07:44:09.862Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12800,"lastLineAtMs":1778312649862}
+{"t":"2026-05-09T07:44:13.861Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13000,"lastLineAtMs":1778312653861}
+{"t":"2026-05-09T07:44:17.858Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13200,"lastLineAtMs":1778312657858}
+{"t":"2026-05-09T07:44:21.856Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13400,"lastLineAtMs":1778312661856}
+{"t":"2026-05-09T07:44:25.854Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13600,"lastLineAtMs":1778312665854}
+{"t":"2026-05-09T07:44:29.848Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13800,"lastLineAtMs":1778312669848}
+{"t":"2026-05-09T07:44:33.846Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14000,"lastLineAtMs":1778312673846}
+{"t":"2026-05-09T07:44:37.843Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14200,"lastLineAtMs":1778312677843}
+{"t":"2026-05-09T07:44:41.841Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14400,"lastLineAtMs":1778312681841}
+{"t":"2026-05-09T07:44:45.839Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14600,"lastLineAtMs":1778312685839}
+{"t":"2026-05-09T07:44:49.837Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14800,"lastLineAtMs":1778312689837}
+{"t":"2026-05-09T07:44:53.838Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15000,"lastLineAtMs":1778312693838}
+{"t":"2026-05-09T07:44:57.836Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15200,"lastLineAtMs":1778312697836}
+{"t":"2026-05-09T07:45:01.833Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15400,"lastLineAtMs":1778312701833}
+{"t":"2026-05-09T07:45:05.828Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15600,"lastLineAtMs":1778312705828}
+{"t":"2026-05-09T07:45:09.826Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15800,"lastLineAtMs":1778312709826}
+{"t":"2026-05-09T07:45:13.824Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16000,"lastLineAtMs":1778312713824}
+{"t":"2026-05-09T07:45:17.821Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16200,"lastLineAtMs":1778312717821}
+{"t":"2026-05-09T07:45:21.819Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16400,"lastLineAtMs":1778312721819}
+{"t":"2026-05-09T07:45:25.817Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16600,"lastLineAtMs":1778312725817}
+{"t":"2026-05-09T07:45:29.815Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16800,"lastLineAtMs":1778312729815}
+{"t":"2026-05-09T07:45:33.813Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17000,"lastLineAtMs":1778312733813}
+{"t":"2026-05-09T07:45:37.811Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17200,"lastLineAtMs":1778312737811}
+{"t":"2026-05-09T07:45:41.805Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17400,"lastLineAtMs":1778312741805}
+{"t":"2026-05-09T07:45:45.803Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17600,"lastLineAtMs":1778312745803}
+{"t":"2026-05-09T07:45:49.801Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17800,"lastLineAtMs":1778312749801}
+{"t":"2026-05-09T07:45:53.799Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18000,"lastLineAtMs":1778312753799}
+{"t":"2026-05-09T07:45:57.797Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18200,"lastLineAtMs":1778312757797}
+{"t":"2026-05-09T07:46:01.795Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18400,"lastLineAtMs":1778312761795}
+{"t":"2026-05-09T07:46:05.793Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18600,"lastLineAtMs":1778312765793}
+{"t":"2026-05-09T07:46:09.790Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18800,"lastLineAtMs":1778312769790}
+{"t":"2026-05-09T07:46:13.789Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19000,"lastLineAtMs":1778312773789}
+{"t":"2026-05-09T07:46:17.783Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19200,"lastLineAtMs":1778312777782}
+{"t":"2026-05-09T07:46:21.781Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19400,"lastLineAtMs":1778312781781}
+{"t":"2026-05-09T07:46:25.778Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19600,"lastLineAtMs":1778312785778}
+{"t":"2026-05-09T07:46:29.776Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19800,"lastLineAtMs":1778312789776}
+{"t":"2026-05-09T07:46:33.774Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":20000,"lastLineAtMs":1778312793774}
+{"t":"2026-05-09T07:46:37.772Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":20200,"lastLineAtMs":1778312797772}
+{"t":"2026-05-09T07:46:41.770Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":20400,"lastLineAtMs":1778312801770}
+{"t":"2026-05-09T07:46:45.768Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":20600,"lastLineAtMs":1778312805768}
+{"t":"2026-05-09T07:46:49.766Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":20800,"lastLineAtMs":1778312809766}
+{"t":"2026-05-09T07:46:53.758Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":21000,"lastLineAtMs":1778312813758}
+{"t":"2026-05-09T07:46:57.756Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":21200,"lastLineAtMs":1778312817756}
+{"t":"2026-05-09T07:47:01.754Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":21400,"lastLineAtMs":1778312821754}
+{"t":"2026-05-09T07:47:05.752Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":21600,"lastLineAtMs":1778312825752}
+{"t":"2026-05-09T07:47:09.749Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":21800,"lastLineAtMs":1778312829749}
+{"t":"2026-05-09T07:47:13.747Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":22000,"lastLineAtMs":1778312833747}
+{"t":"2026-05-09T07:47:17.745Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":22200,"lastLineAtMs":1778312837745}
+{"t":"2026-05-09T07:47:21.743Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":22400,"lastLineAtMs":1778312841743}
+{"t":"2026-05-09T07:47:25.737Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":22600,"lastLineAtMs":1778312845737}
+{"t":"2026-05-09T07:47:29.735Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":22800,"lastLineAtMs":1778312849735}
+{"t":"2026-05-09T07:47:33.733Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":23000,"lastLineAtMs":1778312853733}
+{"t":"2026-05-09T07:47:37.731Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":23200,"lastLineAtMs":1778312857731}
+{"t":"2026-05-09T07:47:41.729Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":23400,"lastLineAtMs":1778312861729}
+{"t":"2026-05-09T07:47:45.727Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":23600,"lastLineAtMs":1778312865727}
+{"t":"2026-05-09T07:47:49.725Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":23800,"lastLineAtMs":1778312869725}
+{"t":"2026-05-09T07:47:53.724Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":24000,"lastLineAtMs":1778312873724}
+{"t":"2026-05-09T07:47:57.721Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":24200,"lastLineAtMs":1778312877721}
+{"t":"2026-05-09T07:48:01.717Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":24400,"lastLineAtMs":1778312881717}
+{"t":"2026-05-09T07:48:05.713Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":24600,"lastLineAtMs":1778312885713}
+{"t":"2026-05-09T07:48:09.711Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":24800,"lastLineAtMs":1778312889711}
+{"t":"2026-05-09T07:48:13.709Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":25000,"lastLineAtMs":1778312893709}
+{"t":"2026-05-09T07:48:17.707Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":25200,"lastLineAtMs":1778312897707}
+{"t":"2026-05-09T07:48:21.705Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":25400,"lastLineAtMs":1778312901705}
+{"t":"2026-05-09T07:48:25.703Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":25600,"lastLineAtMs":1778312905703}
+{"t":"2026-05-09T07:48:29.701Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":25800,"lastLineAtMs":1778312909701}
+{"t":"2026-05-09T07:48:33.695Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":26000,"lastLineAtMs":1778312913695}
+{"t":"2026-05-09T07:48:37.693Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":26200,"lastLineAtMs":1778312917693}
+{"t":"2026-05-09T07:48:41.691Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":26400,"lastLineAtMs":1778312921691}
+{"t":"2026-05-09T07:48:45.689Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":26600,"lastLineAtMs":1778312925689}
+{"t":"2026-05-09T07:48:49.686Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":26800,"lastLineAtMs":1778312929686}
+{"t":"2026-05-09T07:48:53.683Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":27000,"lastLineAtMs":1778312933683}
+{"t":"2026-05-09T07:48:57.403Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:48:57.414Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:48:57.418Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:48:57.681Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":27200,"lastLineAtMs":1778312937681}
+{"t":"2026-05-09T07:49:01.679Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":27400,"lastLineAtMs":1778312941679}
+{"t":"2026-05-09T07:49:05.673Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":27600,"lastLineAtMs":1778312945673}
+{"t":"2026-05-09T07:49:09.671Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":27800,"lastLineAtMs":1778312949671}
+{"t":"2026-05-09T07:49:13.669Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":28000,"lastLineAtMs":1778312953669}
+{"t":"2026-05-09T07:49:17.667Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":28200,"lastLineAtMs":1778312957667}
+{"t":"2026-05-09T07:49:21.664Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":28400,"lastLineAtMs":1778312961664}
+{"t":"2026-05-09T07:49:25.662Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":28600,"lastLineAtMs":1778312965662}
+{"t":"2026-05-09T07:49:29.660Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":28800,"lastLineAtMs":1778312969660}
+{"t":"2026-05-09T07:49:33.658Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":29000,"lastLineAtMs":1778312973658}
+{"t":"2026-05-09T07:49:37.656Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":29200,"lastLineAtMs":1778312977656}
+{"t":"2026-05-09T07:49:41.650Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":29400,"lastLineAtMs":1778312981650}
+{"t":"2026-05-09T07:49:45.648Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":29600,"lastLineAtMs":1778312985648}
+{"t":"2026-05-09T07:49:47.484Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:49:49.493Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:49:49.635Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:49:49.647Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:49:49.651Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:49:49.653Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":29800,"lastLineAtMs":1778312989653}
+{"t":"2026-05-09T07:49:53.643Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":30000,"lastLineAtMs":1778312993643}
+{"t":"2026-05-09T07:49:57.641Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":30200,"lastLineAtMs":1778312997641}
+{"t":"2026-05-09T07:50:01.639Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":30400,"lastLineAtMs":1778313001639}
+{"t":"2026-05-09T07:50:05.637Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":30600,"lastLineAtMs":1778313005637}
+{"t":"2026-05-09T07:50:07.392Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:50:07.516Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:50:07.531Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:50:07.534Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:50:07.554Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:50:07.604Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:50:07.617Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:50:07.620Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:50:07.739Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:50:07.812Z","level":"info","scope":"ws","msg":"client connected","remote":"::1"}
+{"t":"2026-05-09T07:50:09.634Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":30800,"lastLineAtMs":1778313009634}
+{"t":"2026-05-09T07:50:13.629Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":31000,"lastLineAtMs":1778313013629}
+{"t":"2026-05-09T07:50:17.626Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":31200,"lastLineAtMs":1778313017626}
+{"t":"2026-05-09T07:50:21.624Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":31400,"lastLineAtMs":1778313021624}
+{"t":"2026-05-09T07:50:25.622Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":31600,"lastLineAtMs":1778313025622}
+{"t":"2026-05-09T07:50:29.620Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":31800,"lastLineAtMs":1778313029620}
+{"t":"2026-05-09T07:50:31.289Z","level":"info","scope":"ws","msg":"client disconnected"}
+{"t":"2026-05-09T07:50:33.618Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":32000,"lastLineAtMs":1778313033618}
+{"t":"2026-05-09T07:50:37.616Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":32200,"lastLineAtMs":1778313037616}
+{"t":"2026-05-09T07:50:41.614Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":32400,"lastLineAtMs":1778313041614}
+{"t":"2026-05-09T07:50:45.608Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":32600,"lastLineAtMs":1778313045608}
+{"t":"2026-05-09T07:50:49.606Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":32800,"lastLineAtMs":1778313049606}
+{"t":"2026-05-09T07:50:53.598Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":33000,"lastLineAtMs":1778313053598}
+{"t":"2026-05-09T07:50:57.596Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":33200,"lastLineAtMs":1778313057596}
+{"t":"2026-05-09T07:51:01.594Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":33400,"lastLineAtMs":1778313061594}
+{"t":"2026-05-09T07:51:05.592Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":33600,"lastLineAtMs":1778313065592}
+{"t":"2026-05-09T07:51:09.590Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":33800,"lastLineAtMs":1778313069590}
+{"t":"2026-05-09T07:51:13.588Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":34000,"lastLineAtMs":1778313073588}
+{"t":"2026-05-09T07:51:17.582Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":34200,"lastLineAtMs":1778313077582}
+{"t":"2026-05-09T07:51:21.580Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":34400,"lastLineAtMs":1778313081580}
+{"t":"2026-05-09T07:51:25.578Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":34600,"lastLineAtMs":1778313085578}
+{"t":"2026-05-09T07:51:29.576Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":34800,"lastLineAtMs":1778313089576}
+{"t":"2026-05-09T07:51:33.573Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":35000,"lastLineAtMs":1778313093573}
+{"t":"2026-05-09T07:51:37.572Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":35200,"lastLineAtMs":1778313097572}
+{"t":"2026-05-09T07:51:41.569Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":35400,"lastLineAtMs":1778313101569}
+{"t":"2026-05-09T07:51:45.567Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":35600,"lastLineAtMs":1778313105567}
+{"t":"2026-05-09T07:51:49.561Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":35800,"lastLineAtMs":1778313109561}
+{"t":"2026-05-09T07:51:53.564Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":36000,"lastLineAtMs":1778313113564}
+{"t":"2026-05-09T07:51:57.562Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":36200,"lastLineAtMs":1778313117562}
+{"t":"2026-05-09T07:52:01.560Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":36400,"lastLineAtMs":1778313121560}
+Restarting 'src/index.js'
+Restarting 'src/index.js'
+{"t":"2026-05-09T07:52:06.644Z","level":"info","scope":"main","msg":"server listening","httpHost":"localhost","httpPort":3001,"ws":"same-port"}
+{"t":"2026-05-09T07:52:06.650Z","level":"info","scope":"serial","msg":"serial port opened","path":"COM5","baudRate":115200}
+{"t":"2026-05-09T07:52:06.652Z","level":"info","scope":"serial","msg":"first serial line received","preview":"0\":735779,\"ax\":0.000,\"ay\":0.000,\"az\":0.000,\"gx\":0.000,\"gy\":0.000,\"gz\":0.000}"}
+Restarting 'src/index.js'
+{"t":"2026-05-09T07:52:07.449Z","level":"info","scope":"main","msg":"server listening","httpHost":"localhost","httpPort":3001,"ws":"same-port"}
+{"t":"2026-05-09T07:52:07.455Z","level":"info","scope":"serial","msg":"serial port opened","path":"COM5","baudRate":115200}
+{"t":"2026-05-09T07:52:10.055Z","level":"info","scope":"serial","msg":"first serial line received","preview":"{\"timestamp_ms\":1830,\"ax\":-0.455,\"ay\":0.022,\"az\":10.252,\"gx\":-5.725,\"gy\":2.870,\"gz\":2.015}"}
+{"t":"2026-05-09T07:52:10.058Z","level":"info","scope":"backup","msg":"sample backup enabled","filePath":"C:\\Users\\user\\Desktop\\parkinson - main\\backend\\data\\samples-2026-05-09.jsonl"}
+{"t":"2026-05-09T07:52:14.032Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":200,"lastLineAtMs":1778313134032}
+{"t":"2026-05-09T07:52:18.030Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":400,"lastLineAtMs":1778313138030}
+{"t":"2026-05-09T07:52:22.027Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":600,"lastLineAtMs":1778313142027}
+{"t":"2026-05-09T07:52:26.026Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":800,"lastLineAtMs":1778313146026}
+{"t":"2026-05-09T07:52:30.023Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1000,"lastLineAtMs":1778313150023}
+{"t":"2026-05-09T07:52:34.021Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1200,"lastLineAtMs":1778313154021}
+{"t":"2026-05-09T07:52:38.015Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1400,"lastLineAtMs":1778313158015}
+{"t":"2026-05-09T07:52:42.015Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1600,"lastLineAtMs":1778313162015}
+{"t":"2026-05-09T07:52:46.011Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1800,"lastLineAtMs":1778313166011}
+{"t":"2026-05-09T07:52:50.009Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2000,"lastLineAtMs":1778313170009}
+{"t":"2026-05-09T07:52:54.008Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2200,"lastLineAtMs":1778313174008}
+{"t":"2026-05-09T07:52:58.005Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2400,"lastLineAtMs":1778313178005}
+{"t":"2026-05-09T07:53:02.003Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2600,"lastLineAtMs":1778313182003}
+{"t":"2026-05-09T07:53:06.000Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2800,"lastLineAtMs":1778313186000}
+{"t":"2026-05-09T07:53:09.997Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3000,"lastLineAtMs":1778313189997}
+{"t":"2026-05-09T07:53:13.991Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3200,"lastLineAtMs":1778313193991}
+{"t":"2026-05-09T07:53:17.989Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3400,"lastLineAtMs":1778313197989}
+{"t":"2026-05-09T07:53:21.986Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3600,"lastLineAtMs":1778313201986}
+{"t":"2026-05-09T07:53:25.984Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3800,"lastLineAtMs":1778313205984}
+{"t":"2026-05-09T07:53:29.982Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4000,"lastLineAtMs":1778313209982}
+{"t":"2026-05-09T07:53:33.980Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4200,"lastLineAtMs":1778313213980}
+{"t":"2026-05-09T07:53:37.978Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4400,"lastLineAtMs":1778313217978}
+{"t":"2026-05-09T07:53:41.976Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4600,"lastLineAtMs":1778313221976}
+{"t":"2026-05-09T07:53:45.970Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4800,"lastLineAtMs":1778313225970}
+{"t":"2026-05-09T07:53:49.968Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5000,"lastLineAtMs":1778313229968}
+{"t":"2026-05-09T07:53:53.966Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5200,"lastLineAtMs":1778313233966}
+{"t":"2026-05-09T07:53:57.964Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5400,"lastLineAtMs":1778313237964}
+{"t":"2026-05-09T07:54:01.962Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5600,"lastLineAtMs":1778313241962}
+{"t":"2026-05-09T07:54:05.959Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5800,"lastLineAtMs":1778313245959}
+{"t":"2026-05-09T07:54:09.956Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6000,"lastLineAtMs":1778313249956}
+{"t":"2026-05-09T07:54:13.955Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6200,"lastLineAtMs":1778313253955}
+{"t":"2026-05-09T07:54:17.948Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6400,"lastLineAtMs":1778313257948}
+{"t":"2026-05-09T07:54:21.946Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6600,"lastLineAtMs":1778313261946}
+{"t":"2026-05-09T07:54:25.944Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6800,"lastLineAtMs":1778313265944}
+{"t":"2026-05-09T07:54:29.943Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7000,"lastLineAtMs":1778313269943}
+{"t":"2026-05-09T07:54:33.940Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7200,"lastLineAtMs":1778313273940}
+{"t":"2026-05-09T07:54:37.938Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7400,"lastLineAtMs":1778313277938}
+{"t":"2026-05-09T07:54:41.936Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7600,"lastLineAtMs":1778313281936}
+{"t":"2026-05-09T07:54:45.933Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7800,"lastLineAtMs":1778313285933}
+{"t":"2026-05-09T07:54:49.928Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8000,"lastLineAtMs":1778313289928}
+{"t":"2026-05-09T07:54:53.926Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8200,"lastLineAtMs":1778313293926}
+{"t":"2026-05-09T07:54:57.924Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8400,"lastLineAtMs":1778313297924}
+{"t":"2026-05-09T07:55:01.921Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8600,"lastLineAtMs":1778313301921}
+{"t":"2026-05-09T07:55:05.919Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":8800,"lastLineAtMs":1778313305919}
+{"t":"2026-05-09T07:55:09.916Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9000,"lastLineAtMs":1778313309916}
+{"t":"2026-05-09T07:55:13.914Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9200,"lastLineAtMs":1778313313914}
+{"t":"2026-05-09T07:55:17.912Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9400,"lastLineAtMs":1778313317912}
+{"t":"2026-05-09T07:55:21.906Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9600,"lastLineAtMs":1778313321906}
+{"t":"2026-05-09T07:55:25.904Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":9800,"lastLineAtMs":1778313325904}
+{"t":"2026-05-09T07:55:29.902Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10000,"lastLineAtMs":1778313329902}
+{"t":"2026-05-09T07:55:33.900Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10200,"lastLineAtMs":1778313333900}
+{"t":"2026-05-09T07:55:37.897Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10400,"lastLineAtMs":1778313337897}
+{"t":"2026-05-09T07:55:41.895Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10600,"lastLineAtMs":1778313341895}
+{"t":"2026-05-09T07:55:45.894Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":10800,"lastLineAtMs":1778313345894}
+{"t":"2026-05-09T07:55:49.891Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11000,"lastLineAtMs":1778313349891}
+{"t":"2026-05-09T07:55:53.885Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11200,"lastLineAtMs":1778313353885}
+{"t":"2026-05-09T07:55:57.883Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11400,"lastLineAtMs":1778313357883}
+{"t":"2026-05-09T07:56:01.881Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11600,"lastLineAtMs":1778313361881}
+{"t":"2026-05-09T07:56:05.879Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":11800,"lastLineAtMs":1778313365879}
+{"t":"2026-05-09T07:56:09.877Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12000,"lastLineAtMs":1778313369877}
+{"t":"2026-05-09T07:56:13.875Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12200,"lastLineAtMs":1778313373875}
+{"t":"2026-05-09T07:56:17.873Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12400,"lastLineAtMs":1778313377873}
+{"t":"2026-05-09T07:56:21.870Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12600,"lastLineAtMs":1778313381870}
+{"t":"2026-05-09T07:56:25.865Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":12800,"lastLineAtMs":1778313385865}
+{"t":"2026-05-09T07:56:29.863Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13000,"lastLineAtMs":1778313389863}
+{"t":"2026-05-09T07:56:33.860Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13200,"lastLineAtMs":1778313393860}
+{"t":"2026-05-09T07:56:37.859Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13400,"lastLineAtMs":1778313397859}
+{"t":"2026-05-09T07:56:41.856Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13600,"lastLineAtMs":1778313401856}
+{"t":"2026-05-09T07:56:45.854Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":13800,"lastLineAtMs":1778313405854}
+{"t":"2026-05-09T07:56:49.853Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14000,"lastLineAtMs":1778313409853}
+{"t":"2026-05-09T07:56:53.850Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14200,"lastLineAtMs":1778313413850}
+{"t":"2026-05-09T07:56:57.844Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14400,"lastLineAtMs":1778313417844}
+{"t":"2026-05-09T07:57:01.842Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14600,"lastLineAtMs":1778313421842}
+{"t":"2026-05-09T07:57:05.840Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":14800,"lastLineAtMs":1778313425840}
+{"t":"2026-05-09T07:57:09.839Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15000,"lastLineAtMs":1778313429839}
+{"t":"2026-05-09T07:57:13.837Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15200,"lastLineAtMs":1778313433837}
+{"t":"2026-05-09T07:57:17.835Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15400,"lastLineAtMs":1778313437835}
+{"t":"2026-05-09T07:57:21.833Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15600,"lastLineAtMs":1778313441833}
+{"t":"2026-05-09T07:57:25.831Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":15800,"lastLineAtMs":1778313445831}
+{"t":"2026-05-09T07:57:29.825Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16000,"lastLineAtMs":1778313449825}
+{"t":"2026-05-09T07:57:33.823Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16200,"lastLineAtMs":1778313453823}
+{"t":"2026-05-09T07:57:37.821Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16400,"lastLineAtMs":1778313457821}
+{"t":"2026-05-09T07:57:41.819Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16600,"lastLineAtMs":1778313461819}
+{"t":"2026-05-09T07:57:45.817Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":16800,"lastLineAtMs":1778313465817}
+{"t":"2026-05-09T07:57:49.815Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17000,"lastLineAtMs":1778313469815}
+{"t":"2026-05-09T07:57:53.813Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17200,"lastLineAtMs":1778313473813}
+{"t":"2026-05-09T07:57:57.811Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17400,"lastLineAtMs":1778313477811}
+{"t":"2026-05-09T07:58:01.805Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17600,"lastLineAtMs":1778313481805}
+{"t":"2026-05-09T07:58:05.802Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":17800,"lastLineAtMs":1778313485802}
+{"t":"2026-05-09T07:58:09.800Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18000,"lastLineAtMs":1778313489800}
+{"t":"2026-05-09T07:58:13.798Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18200,"lastLineAtMs":1778313493798}
+{"t":"2026-05-09T07:58:17.795Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18400,"lastLineAtMs":1778313497795}
+{"t":"2026-05-09T07:58:21.793Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18600,"lastLineAtMs":1778313501793}
+{"t":"2026-05-09T07:58:25.791Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":18800,"lastLineAtMs":1778313505791}
+{"t":"2026-05-09T07:58:29.789Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19000,"lastLineAtMs":1778313509789}
+{"t":"2026-05-09T07:58:33.784Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19200,"lastLineAtMs":1778313513784}
+{"t":"2026-05-09T07:58:37.781Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19400,"lastLineAtMs":1778313517781}
+{"t":"2026-05-09T07:58:41.779Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19600,"lastLineAtMs":1778313521779}
+{"t":"2026-05-09T07:58:45.779Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":19800,"lastLineAtMs":1778313525779}
+{"t":"2026-05-09T07:58:49.775Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":20000,"lastLineAtMs":1778313529775}
+{"t":"2026-05-09T08:28:32.659Z","level":"info","scope":"serial","msg":"reconnecting serial port","path":"COM5","reason":"closed"}
+{"t":"2026-05-09T08:28:34.669Z","level":"info","scope":"serial","msg":"reconnecting serial port","path":"COM5","reason":"open failed"}
+{"t":"2026-05-09T08:28:36.685Z","level":"info","scope":"serial","msg":"reconnecting serial port","path":"COM5","reason":"open failed"}
+{"t":"2026-05-09T08:28:36.689Z","level":"info","scope":"serial","msg":"serial port opened","path":"COM5","baudRate":115200}
+{"t":"2026-05-09T08:28:39.289Z","level":"info","scope":"serial","msg":"first serial line received","preview":"\u0007\u0001\t\u0012{\"timestamp_ms\":1830,\"ax\":-0.417,\"ay\":0.050,\"az\":10.228,\"gx\":-5.679,\"gy\":2.931,\"gz\":2.031}"}
+{"t":"2026-05-09T08:28:43.266Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":200,"lastLineAtMs":1778315323266}
+{"t":"2026-05-09T08:28:47.264Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":400,"lastLineAtMs":1778315327264}
+{"t":"2026-05-09T08:28:51.262Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":600,"lastLineAtMs":1778315331262}
+{"t":"2026-05-09T08:28:55.260Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":800,"lastLineAtMs":1778315335259}
+{"t":"2026-05-09T08:28:59.258Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1000,"lastLineAtMs":1778315339258}
+{"t":"2026-05-09T08:29:03.256Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1200,"lastLineAtMs":1778315343256}
+{"t":"2026-05-09T08:29:07.253Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1400,"lastLineAtMs":1778315347253}
+{"t":"2026-05-09T08:29:11.247Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1600,"lastLineAtMs":1778315351247}
+{"t":"2026-05-09T08:29:15.245Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":1800,"lastLineAtMs":1778315355245}
+{"t":"2026-05-09T08:29:19.243Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2000,"lastLineAtMs":1778315359243}
+{"t":"2026-05-09T08:29:23.242Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2200,"lastLineAtMs":1778315363241}
+{"t":"2026-05-09T08:29:27.239Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2400,"lastLineAtMs":1778315367239}
+{"t":"2026-05-09T08:29:31.238Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2600,"lastLineAtMs":1778315371238}
+{"t":"2026-05-09T08:29:35.236Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":2800,"lastLineAtMs":1778315375236}
+{"t":"2026-05-09T08:29:39.230Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3000,"lastLineAtMs":1778315379230}
+{"t":"2026-05-09T08:29:43.227Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3200,"lastLineAtMs":1778315383227}
+{"t":"2026-05-09T08:29:47.225Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3400,"lastLineAtMs":1778315387225}
+{"t":"2026-05-09T08:29:51.223Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3600,"lastLineAtMs":1778315391223}
+{"t":"2026-05-09T08:29:55.222Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":3800,"lastLineAtMs":1778315395222}
+{"t":"2026-05-09T08:29:59.219Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4000,"lastLineAtMs":1778315399219}
+{"t":"2026-05-09T08:30:03.217Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4200,"lastLineAtMs":1778315403217}
+{"t":"2026-05-09T08:30:07.216Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4400,"lastLineAtMs":1778315407216}
+{"t":"2026-05-09T08:30:11.209Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4600,"lastLineAtMs":1778315411209}
+{"t":"2026-05-09T08:30:15.207Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":4800,"lastLineAtMs":1778315415207}
+{"t":"2026-05-09T08:30:19.204Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5000,"lastLineAtMs":1778315419204}
+{"t":"2026-05-09T08:30:23.203Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5200,"lastLineAtMs":1778315423203}
+{"t":"2026-05-09T08:30:27.203Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5400,"lastLineAtMs":1778315427203}
+{"t":"2026-05-09T08:30:31.193Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5600,"lastLineAtMs":1778315431193}
+{"t":"2026-05-09T08:30:35.191Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":5800,"lastLineAtMs":1778315435191}
+{"t":"2026-05-09T08:30:39.189Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6000,"lastLineAtMs":1778315439189}
+{"t":"2026-05-09T08:30:43.183Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6200,"lastLineAtMs":1778315443183}
+{"t":"2026-05-09T08:30:47.181Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6400,"lastLineAtMs":1778315447181}
+{"t":"2026-05-09T08:30:51.179Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6600,"lastLineAtMs":1778315451179}
+{"t":"2026-05-09T08:30:55.177Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":6800,"lastLineAtMs":1778315455177}
+{"t":"2026-05-09T08:30:59.175Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7000,"lastLineAtMs":1778315459175}
+{"t":"2026-05-09T08:31:03.173Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7200,"lastLineAtMs":1778315463173}
+{"t":"2026-05-09T08:31:07.171Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7400,"lastLineAtMs":1778315467171}
+{"t":"2026-05-09T08:31:11.165Z","level":"info","scope":"serial","msg":"serial ingest heartbeat","lines":7600,"lastLineAtMs":1778315471165}

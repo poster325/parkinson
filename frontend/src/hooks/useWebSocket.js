@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { createWsClient } from "../api/wsClient.js";
 
 export function useWebSocket() {
@@ -27,6 +27,9 @@ export function useWebSocket() {
   const [status, setStatus] = useState(null);
   const [sample, setSample] = useState(null);
   const [analysis, setAnalysis] = useState(null);
+  const lastStatusRenderAtRef = useRef(0);
+  const lastSampleRenderAtRef = useRef(0);
+  const lastAnalysisRenderAtRef = useRef(0);
 
   useEffect(() => {
     const client = createWsClient({
@@ -40,9 +43,19 @@ export function useWebSocket() {
       onMessage: (msg) => {
         if (!msg || typeof msg !== "object") return;
         const { type, payload } = msg;
-        if (type === "status") setStatus(payload);
-        if (type === "sample") setSample(payload);
-        if (type === "analysis") setAnalysis(payload);
+        const now = Date.now();
+        if (type === "status" && now - lastStatusRenderAtRef.current >= 1000) {
+          lastStatusRenderAtRef.current = now;
+          setStatus(payload);
+        }
+        if (type === "sample" && now - lastSampleRenderAtRef.current >= 120) {
+          lastSampleRenderAtRef.current = now;
+          setSample(payload);
+        }
+        if (type === "analysis" && now - lastAnalysisRenderAtRef.current >= 250) {
+          lastAnalysisRenderAtRef.current = now;
+          setAnalysis(payload);
+        }
       }
     });
 
@@ -51,4 +64,3 @@ export function useWebSocket() {
 
   return { url, connected, lastError, status, sample, analysis };
 }
-
